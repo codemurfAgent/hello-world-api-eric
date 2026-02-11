@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hello-world-api-eric
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+    healthCheckPath: /api/health
